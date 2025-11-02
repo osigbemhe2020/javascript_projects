@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creature Search App</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6fb;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .wrapper {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      padding: 25px 30px;
+      text-align: center;
+      width: 350px;
+      max-width: 90%;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .wrapper:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .game-container {
+      margin-top: 15px;
+    }
+
+    #search-input {
+      margin-top: 10px;
+      padding: 10px;
+      width: 65%;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: border 0.2s ease-in-out;
+    }
+
+    #search-input:focus {
+      border-color: #3360da;
+    }
+
+    #search-button {
+      margin-left: 8px;
+      padding: 10px 16px;
+      background-color: #3360da;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background-color 0.2s ease-in-out;
+    }
+
+    #search-button:hover {
+      background-color: #2748a0;
+    }
+
+    .results-container {
+      margin-top: 18px;
+      font-weight: bold;
+      font-size: 0.95em;
+      color: #444;
+    }
+
+    #types span {
+      background: #3360da;
+      color: #fff;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 0.8em;
+      margin: 3px;
+      display: inline-block;
+    }
+
+    table {
+      margin-top: 25px;
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.9em;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #eaeef8;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h2>RPG Creature Search App</h2>
+    <div class="game-container">
+      <div class="search-container">
+        <label for="searchInput">Search Creatures:</label><br />
+        <input type="text" id="search-input" placeholder="Pyrolynx" required />
+        <button id="search-button">Search</button>
+      </div>
+      <div class="results-container" id="resultsContainer">
+        <span id="creature-name"></span> <span id="creature-id"></span><br />
+        <span id="weight"></span> <span id="height"></span><br />
+        <div id="types"></div>
+        <div>
+          <span id="special"></span><br />
+          <span id="special-desc"></span>
+        </div>
+      </div>
+
+      <table id="creatureTable">
+        <thead>
+          <tr>
+            <th>Base</th>
+            <th>Stats</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HP:</td><td id="hp"></td></tr>
+          <tr><td>Attack:</td><td id="attack"></td></tr>
+          <tr><td>Defense:</td><td id="defense"></td></tr>
+          <tr><td>Special Attack:</td><td id="special-attack"></td></tr>
+          <tr><td>Special Defense:</td><td id="special-defense"></td></tr>
+          <tr><td>Speed:</td><td id="speed"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script src="rpg.js"></script>
+</body>
+</html>

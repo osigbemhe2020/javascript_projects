@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Projects</title>
+    <style>
+        
+         .container{
+            width: 60%;
+            margin: 2em auto;
+            padding: 1em 2em;
+            border-radius: 1em;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .container h1{
+            text-align: center;
+            margin-bottom: 0.5em;
+            font-size: 2.5em;
+        }
+        .container p{
+            font-size: 1.2em;
+            line-height: 1.2em;
+        }
+        .container ul{
+            margin-top: 1em;
+            font-size: 1.1em;
+            line-height: 1.2em;
+        }
+        .container ul li{
+            margin-bottom: 0.5em;
+            list-style-type: square;
+        }
+        .container ul li::marker {
+       color: blue; /* bullet color */}
+        .content{
+            margin: 0.5em auto;
+            margin-top: 1.5em;
+            width: 80%;
+        }
+        .content button{
+            width: 100%;
+            margin: 0.6em auto;
+            padding: 1em;
+            border-radius: 0.5em;
+            border: none;
+            background-color: rgb(51, 90, 218);
+            color: white;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .content button:hover{
+            background-color: rgb(30, 60, 140);
+        }
+         .content{
+             display: flex;
+             justify-content: space-around;
+             margin-top: 20px;
+         } 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Projects</h1>
+        <p><b>Love JavaScript</b><br>
+          here are some of the JavaScript projects i have created 
+        </p>
+        <ul>
+            <li>Phone Number Validator: validates if it is a valid Nigerian Phone number</li>
+            <li>Cash register: I built a cash register app that will return change to the customer based on the price of the item, the amount 
+                of cash provided by the customer, and the amount of cash in the cash drawer </li>
+            <li> Creature Search App: i built an app that will search for creatures from an RPG game by name or ID and display the results to the user, the creature data are retrived from freeCodeCamp's RPG Creature API.</li>
+        </ul>
+        <div class="content">
+             <a href='telValidator/tel.html' target="_blank"><button> Phone Number Validator</button></a>
+             <a href='cashRegister/cash.html' target="_blank"><button> Cash Register</button></a>
+             <a href='RPGgame/rpg.html' target="_blank"><button> Creature Search App</button></a>  
+        </div>
+    </div>
+</body>
+</html>

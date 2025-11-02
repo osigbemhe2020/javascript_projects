@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telephone Number Validator</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6fb;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .wrapper {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      padding: 30px 40px;
+      text-align: center;
+      width: 350px;
+      max-width: 90%;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .wrapper:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: 500;
+      color: #444;
+    }
+
+    #user-input {
+      margin-top: 10px;
+      padding: 10px;
+      width: 80%;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: border-color 0.2s ease-in-out;
+    }
+
+    #user-input:focus {
+      border-color: #3360da;
+    }
+
+    #results-div {
+      background-color: #eaf0ff;
+      color: #2c3e50;
+      border-radius: 6px;
+      padding: 10px;
+      margin-top: 15px;
+      font-weight: 600;
+      min-height: 24px;
+    }
+
+    .btn-row {
+      margin-top: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn-row button {
+      padding: 10px 20px;
+      background-color: #3360da;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background-color 0.2s ease-in-out, transform 0.2s;
+    }
+
+    .btn-row button:hover {
+      background-color: #2748a0;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 480px) {
+      .wrapper {
+        width: 90%;
+        padding: 20px;
+      }
+
+      #user-input {
+        width: 100%;
+      }
+
+      .btn-row {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h2> Telephone Number Validator</h2>
+    <label for="user-input">Enter a Phone Number:</label><br />
+    <input
+      type="text"
+      id="user-input"
+      placeholder="0809 134 8200"
+      required
+    />
+    <p id="results-div"></p>
+
+    <div class="btn-row">
+      <button id="check-btn">Check</button>
+      <button id="clear-btn">Clear</button>
+    </div>
+  </div>
+
+  <script src="telValidator.js"></script>
+</body>
+</html>
